@@ -1,17 +1,11 @@
 {
-  "version": "0.6.0",
-  "file": "0.6.0/CHUD.exe",
-  "size": 8411648,
-  "sha256": "7165d38fbd962b0cebab2940e5413d4cd010da719af22b2de3f5b90140c7f23c",
+  "version": "0.6.1",
+  "file": "0.6.1/CHUD.exe",
+  "size": 8395776,
+  "sha256": "36310223cd33e0b8d4f074b283a1e2c268ad13e85badd506dbf26773185930aa",
   "notes": [
-    "Animated wallpapers, desktop widgets, one-press mods for Garden Warfare 2, and more.",
-    "Animated wallpapers for the Windows desktop, behind your icons.",
-    "Widgets on the desktop: clock, PC stats, music, notes, pictures and more.",
-    "Play Garden Warfare 2 with mods in one press: Frosty, cryptbase.dll and FrostyFix are taken care of.",
-    "Mods you download from Discord or Nexus show up on the game's page, ready to add.",
-    "A song of your choice plays when CHUD opens.",
-    "Colors match your desktop, even if Windows isn't activated.",
-    "Wallpapers are cut to your screen and kept in full quality.",
-    "CHUD updates itself from now on."
+    "Cleaner covers and game pages.",
+    "Covers that CHUD draws show their name once, not twice.",
+    "No hard edge next to the cover on a game's page in wide windows."
   ]
 }
