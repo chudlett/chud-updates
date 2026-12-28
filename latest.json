@@ -1,10 +1,10 @@
 {
-  "version": "0.11.5",
-  "file": "0.11.5/CHUD.exe",
-  "size": 13060608,
-  "sha256": "e8a6e465d51adc421f3865941cc5bd991493bf4c0c92170ff5cd7ad20d257f1f",
+  "version": "0.11.6",
+  "file": "0.11.6/CHUD.exe",
+  "size": 12997120,
+  "sha256": "151652f67e3712500635865db02613e68e6235f7ff02a3284cd2a8c9ffee6695",
   "notes": [
-    "The girl of the overlay has a new look.",
-    "She got a new look: long red hair, green eyes and a leather jacket. The Overlay page changes her hair and her size."
+    "The girl of the overlay looks the way she did before.",
+    "The new drawing of the girl is out again. The one from before is back until there is a better one."
   ]
 }
