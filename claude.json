@@ -6,9 +6,9 @@
     "Build it for Windows and check it",
     "Send it out as an update"
   ],
-  "step": 4,
-  "minutes": 10,
+  "step": 5,
+  "minutes": 15.0,
   "working": false,
   "version": "0.9.1",
-  "at": 1798481828
+  "at": 1798482974
 }
