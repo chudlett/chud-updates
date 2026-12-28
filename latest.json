@@ -1,15 +1,11 @@
 {
-  "version": "0.7.0",
-  "file": "0.7.0/CHUD.exe",
-  "size": 9430528,
-  "sha256": "15f91b33f8be83c4972138b8b975607650e4b0e375a838c85ccb45a3fd581bfd",
+  "version": "0.7.1",
+  "file": "0.7.1/CHUD.exe",
+  "size": 9433088,
+  "sha256": "9f343d9bb862389d1c1757168808050318094eaff79a6e3adda326d4630b4571",
   "notes": [
-    "Google, YouTube and any other website are apps in CHUD now, right in its window.",
-    "Google, YouTube, Discord, Twitch, Spotify and more are apps in CHUD now. They open in its window, in tabs that are there again next time.",
-    "Search the web from anywhere in CHUD: \"yt lofi\" for YouTube, \"g cats\" for Google, or type an address.",
-    "Any other website can be an app, too. The + in the library adds it.",
-    "Videos fill the whole screen, and links that want a new window get a new tab.",
-    "Every page looks better: your two screens in Wallpapers, a crosshair over a moving landscape, a keyboard that shows your hotkeys.",
-    "Shortcuts such as Ctrl+K work while CHUD is busy."
+    "The search keeps every letter, and has the web first when nothing in CHUD fits.",
+    "Type as fast as you like after Ctrl+K or Ctrl+T on a website. Every letter gets to the search.",
+    "When nothing in CHUD fits what you typed, the search has the web first."
   ]
 }
