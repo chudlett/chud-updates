@@ -1,11 +1,14 @@
 {
-  "version": "0.7.1",
-  "file": "0.7.1/CHUD.exe",
-  "size": 9433088,
-  "sha256": "9f343d9bb862389d1c1757168808050318094eaff79a6e3adda326d4630b4571",
+  "version": "0.8.0",
+  "file": "0.8.0/CHUD.exe",
+  "size": 9548800,
+  "sha256": "6f353cb68d48493273b41fc414ff0723537271785d269d3bb2b4a94397b983b3",
   "notes": [
-    "The search keeps every letter, and has the web first when nothing in CHUD fits.",
-    "Type as fast as you like after Ctrl+K or Ctrl+T on a website. Every letter gets to the search.",
-    "When nothing in CHUD fits what you typed, the search has the web first."
+    "18 themes for the whole app, and a maker for one of your own. Style has them.",
+    "CHUD has themes: 18 ready-made ones in Style. Rest the mouse on one, and the whole app tries it on.",
+    "Make your own: pick the colors of buttons, light, panels and text, or take them from the screen. It keeps every change by itself.",
+    "A theme brings its moving background to every page, and the eye at the top looks out in your color.",
+    "Borders can glow like neon, and light can be stronger or gone.",
+    "Copy a theme as a code, and a friend can paste it. Ctrl+Z takes back what you changed."
   ]
 }
