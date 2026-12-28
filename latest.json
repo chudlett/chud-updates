@@ -1,12 +1,12 @@
 {
-  "version": "0.11.2",
-  "file": "0.11.2/CHUD.exe",
-  "size": 12942848,
-  "sha256": "abc2257723375cd5b79b2be096b2a0ee3d40aca862519874b2fd4438bf344804",
+  "version": "0.11.3",
+  "file": "0.11.3/CHUD.exe",
+  "size": 12961792,
+  "sha256": "eba594c5cc54da986486eb51ace188d0d7d2b6a32e4f44101d5373c7634d0e83",
   "notes": [
-    "An overlay for your games, with FPS, music and an anime girl.",
-    "An overlay in the corner of your game: FPS, how long you've played, PC stats, the song, and an anime girl who has something to say about it.",
-    "Alt+` opens the big one over the game: music, crosshair, colors, and Discord and your other programs.",
-    "FPS needs a yes from Windows once: press \"Turn on FPS\" on the Overlay page, then sign out and in."
+    "New mods for Garden Warfare 2 go in without an error, and the overlay sits at the top right.",
+    "\"Apply new mods\" no longer stops at an error in Frosty. Windows asks you once: choose Yes, and Frosty can change its old files again.",
+    "CryptBase.dll always goes from the game's folder, whoever put it there.",
+    "The overlay starts at the top right, and she is smaller, has red hair and stays on that box."
   ]
 }
