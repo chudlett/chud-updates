@@ -1,19 +1,12 @@
 {
-  "version": "0.10.0",
-  "file": "0.10.0/CHUD.exe",
-  "size": 12409856,
-  "sha256": "ada116e7f7deb1c19090f50c41e54ecf4d7b94b725ed779eb689e3f418e5e9de",
+  "version": "0.11.0",
+  "file": "0.11.0/CHUD.exe",
+  "size": 12490240,
+  "sha256": "a57794cf5dc091ae1da72fa76426aac9a37fc9fffe048daede93cbfd551ab98b",
   "notes": [
-    "Eight new apps for your pen, and a new Tablet page, all with OpenTabletDriver.",
-    "CHUD reads your pen straight from OpenTabletDriver: pressure, both pen buttons and the keys on the tablet.",
-    "Sketch: paint with six brushes, layers and mirror drawing. Put a sketch on your desktop.",
-    "Notebook: handwritten pages. Hold the pen still at the end of a line for a clean shape.",
-    "Desk ink: Ctrl+Alt+D, and you draw on top of anything on your screen.",
-    "Glow: draw with neon light that moves to your music.",
-    "Beat: play along with the pen to whatever song is on.",
-    "Flipbook: draw a small animation and copy it as a GIF.",
-    "ASCII paint: your lines turn into characters, ready for Discord.",
-    "Pen moves: hold a pen button for a ring of shortcuts, or draw a shape. The tablet's keys do things, too.",
-    "The Tablet page shows your pen live and changes OpenTabletDriver's area with one press."
+    "Steam, Discord and Claude in the taskbar, and a start menu of CHUD's own on the Windows key.",
+    "Steam, Discord and Claude have buttons at the top of the left taskbar. A click opens them, another one puts them away.",
+    "In full screen, programs open right beside CHUD's taskbar, so CHUD never goes away.",
+    "In full screen the Windows key opens CHUD's own start menu: switch between open windows, start anything, or just type."
   ]
 }
