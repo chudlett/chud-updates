@@ -1,14 +1,14 @@
 {
-  "title": "Overlay in full screen",
+  "title": "Your own picture as the girl",
   "steps": [
-    "Small overlay",
-    "One yes for full screen and FPS",
-    "Trying it out",
-    "0.11.7 goes out"
+    "Pick or drop one",
+    "Cut out or framed",
+    "Moves with your music",
+    "0.11.8 goes out"
   ],
-  "step": 3,
-  "minutes": 5.0,
+  "step": 0,
+  "minutes": 12.0,
   "working": true,
   "version": "0.11.7",
-  "at": 1798501482
+  "at": 1798502152
 }
