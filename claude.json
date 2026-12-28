@@ -1,14 +1,15 @@
 {
-  "title": "CHUD 0.9.1",
+  "title": "Start menu and overlay",
   "steps": [
-    "Apple Music in the music bar",
-    "Try it with a stand-in",
-    "Build it for Windows and check it",
-    "Send it out as an update"
+    "Steam, Discord and Claude buttons",
+    "A start menu on the Windows key",
+    "Build it for Windows and send it out",
+    "An overlay over games",
+    "Build it for Windows and send it out"
   ],
-  "step": 4,
-  "minutes": 10,
-  "working": false,
+  "step": 1,
+  "minutes": 40.0,
+  "working": true,
   "version": "0.10.0",
-  "at": 1798487266
+  "at": 1798488145
 }
