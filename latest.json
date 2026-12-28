@@ -1,11 +1,12 @@
 {
-  "version": "0.11.1",
-  "file": "0.11.1/CHUD.exe",
-  "size": 12491776,
-  "sha256": "127152416d6a259db6334d49f719b59d917dd5ab779c4a06bd8f048fd4352fba",
+  "version": "0.11.2",
+  "file": "0.11.2/CHUD.exe",
+  "size": 12942848,
+  "sha256": "abc2257723375cd5b79b2be096b2a0ee3d40aca862519874b2fd4438bf344804",
   "notes": [
-    "The Mods page doesn't freeze any more, and Steam, Discord and Claude stay away when you put them away.",
-    "The Mods page no longer freezes CHUD when you have many mods.",
-    "A second click on Steam, Discord or Claude in the taskbar puts them away, and they stay away."
+    "An overlay for your games, with FPS, music and an anime girl.",
+    "An overlay in the corner of your game: FPS, how long you've played, PC stats, the song, and an anime girl who has something to say about it.",
+    "Alt+` opens the big one over the game: music, crosshair, colors, and Discord and your other programs.",
+    "FPS needs a yes from Windows once: press \"Turn on FPS\" on the Overlay page, then sign out and in."
   ]
 }
