@@ -1,16 +1,11 @@
 {
-  "version": "0.9.0",
-  "file": "0.9.0/CHUD.exe",
-  "size": 10803712,
-  "sha256": "9a518a252cd6434b672140a12bdcfb44e94c185b7f70b45da68762516479029b",
+  "version": "0.9.1",
+  "file": "0.9.1/CHUD.exe",
+  "size": 10835456,
+  "sha256": "37512d96626d1831e8c95f86133a4ca09391fc998ae0b7a13787b4f622277c36",
   "notes": [
-    "A taskbar at the left, a Home full of live cards, and the visualizer comes along everywhere.",
-    "A taskbar at the left on every page: your apps, open websites, volume, clock and power. Right-click it to move it.",
-    "While music plays, the visualizer moves behind every page. It can go on your desktop or along the edge of the screen, too.",
-    "Home is full of live cards: clock, weather, news, free games, what you played. Edit lets you drag, resize and add them.",
-    "Games that aren't from Steam get their real covers. Details show your play time per day.",
-    "Today: news about your games, free games, and the YouTube channels and feeds you follow.",
-    "Videos go on in a small window when you leave the website. Two pages fit side by side, and downloads have a panel.",
-    "Mods, Settings, Hotkeys, Profiles and Style use the whole window."
+    "Apple Music, Spotify and browsers show up in the music bar.",
+    "Play something in Apple Music, Spotify or a browser, and it shows in the music bar at the top: name, picture, pause, skip and loop.",
+    "Your hotkeys for play, next, previous and loop work for those, too."
   ]
 }
