@@ -1,12 +1,11 @@
 {
-  "version": "0.6.6",
-  "file": "0.6.6/CHUD.exe",
-  "size": 8932864,
-  "sha256": "ea04246397f0e1cfa563e9755e137e2f1b879ce505e55eafcc5e6015872d32a3",
+  "version": "0.6.7",
+  "file": "0.6.7/CHUD.exe",
+  "size": 8958976,
+  "sha256": "2fffa418ec16cc9d03b7b811190b62c716efc5965f66f896591a3541175fa9e3",
   "notes": [
-    "Pick which screen a wallpaper goes on. Each one can have its own.",
-    "Two screens: pick which one a wallpaper goes on, or both. Each can have its own, animated ones too.",
-    "An upright screen gets upright pictures to pick from.",
-    "\"Put my old wallpaper back\" works for one screen alone."
+    "A small bar at the right edge shows you what Claude is building for CHUD.",
+    "A small bar at the right edge shows Claude working on CHUD, in your accent. Hold the mouse on it to see the steps.",
+    "When a new version comes out while CHUD is open, it is there within minutes."
   ]
 }
