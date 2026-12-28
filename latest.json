@@ -1,12 +1,15 @@
 {
-  "version": "0.6.2",
-  "file": "0.6.2/CHUD.exe",
-  "size": 8424448,
-  "sha256": "4520d835be05d83ff1ecd9d0cee7c5a53ec44f2f2972e037b651cf22bea92b6f",
+  "version": "0.6.3",
+  "file": "0.6.3/CHUD.exe",
+  "size": 8829440,
+  "sha256": "9934d26f2c66aaa83e50e92ff36f1e49aa97995b1fb011f8728e84d71ad1285a",
   "notes": [
-    "Garden Warfare 2 starts with your mods on, and the accent follows the wallpaper of the monitor CHUD is on.",
-    "\"Play with mods\" does FrostyFix's part every time: the EA app and Steam close and reopen with your mods on, then the game starts.",
-    "CHUD says whether Garden Warfare 2 is running with your mods.",
-    "The accent comes from the wallpaper on the monitor that CHUD is on, whatever kind of picture it is."
+    "Windows itself takes your wallpaper's color now, and your Garden Warfare 2 mods have a page of their own.",
+    "Windows takes your wallpaper's color, too: the taskbar, Start and everything else with an accent. Style has the switches.",
+    "Mods have a page of their own: every one with a switch, and what is in the game right now.",
+    "Garden Warfare 2 mods from Nexus, with pictures and search. What you download there is added by itself.",
+    "You see every step while CHUD starts the game with your mods.",
+    "The song for the start plays as soon as its file is in your Downloads.",
+    "Pick your accent from anywhere on the screen."
   ]
 }
