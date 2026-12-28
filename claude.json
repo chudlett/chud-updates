@@ -1,17 +1,14 @@
 {
-  "title": "CHUD 0.7.0",
+  "title": "CHUD 0.7.1",
   "steps": [
-    "Google, YouTube and more as apps",
-    "Polish every page",
-    "Real web pages inside CHUD's window",
-    "Try it all together",
-    "Build it for Windows",
+    "Keep every letter typed right after Ctrl+K",
+    "Put the web first when nothing in CHUD fits",
     "Check that exact app",
     "Send it out as an update"
   ],
-  "step": 7,
-  "minutes": 10,
-  "working": false,
-  "version": "0.7.0",
-  "at": 1798441946
+  "step": 3,
+  "minutes": 1.0,
+  "working": true,
+  "version": "0.7.1",
+  "at": 1798443517
 }
