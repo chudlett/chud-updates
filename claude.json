@@ -1,0 +1,15 @@
+{
+  "title": "CHUD 0.6.7",
+  "steps": [
+    "Write the Claude bar",
+    "Try it on a stand-in PC",
+    "Build it for Windows",
+    "Check that exact app",
+    "Send it out as an update"
+  ],
+  "step": 1,
+  "minutes": 12.0,
+  "working": true,
+  "version": "0.6.5",
+  "at": 1798431959
+}
