@@ -1,16 +1,15 @@
 {
-  "title": "0.11.3: mods without Frosty's error",
+  "title": "0.11.4: the overlay over full screen games",
   "steps": [
-    "Mods: Frosty may change its old files again",
-    "CryptBase.dll always goes",
-    "Overlay top right, red hair, smaller",
-    "Building it on GitHub",
-    "Overlay over full screen games",
+    "0.11.3 is out: mods, CryptBase.dll, overlay at the top right",
+    "Found how to show above full screen",
+    "Building the small helper for it",
+    "Testing it on a real Windows",
     "New drawing of her"
   ],
-  "step": 3,
-  "minutes": 6.0,
+  "step": 2,
+  "minutes": 20.0,
   "working": true,
-  "version": "0.11.2",
-  "at": 1798496568
+  "version": "0.11.3",
+  "at": 1798496885
 }
