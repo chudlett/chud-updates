@@ -1,0 +1,9 @@
+{
+  "version": "1.0.0",
+  "file": "1.0.0/CHUD-Overlay.exe",
+  "size": 665600,
+  "sha256": "e4675d7c11c04adbc1d0c79d1f4aa17f4aa27031abbb5225f2b3448e9fa8e0eb",
+  "notes": [
+    "Shows CHUD's overlay above games in full screen."
+  ]
+}

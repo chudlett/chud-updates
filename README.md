@@ -11,3 +11,6 @@ in its settings.
 
 This repository holds only the finished app. Windows may warn about it the first time, because it isn't signed:
 choose "More info", then "Run anyway".
+
+The folder `overlay` has a small helper. CHUD only fetches it if you want its overlay over games in full screen, tells
+you what it does before that, and can take it out again.
