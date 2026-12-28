@@ -1,14 +1,11 @@
 {
-  "version": "0.8.0",
-  "file": "0.8.0/CHUD.exe",
-  "size": 9548800,
-  "sha256": "6f353cb68d48493273b41fc414ff0723537271785d269d3bb2b4a94397b983b3",
+  "version": "0.8.1",
+  "file": "0.8.1/CHUD.exe",
+  "size": 9551360,
+  "sha256": "938b69eabd04828f45507f1840508e1a251b792923c164982ee2bba35e7bbfb4",
   "notes": [
-    "18 themes for the whole app, and a maker for one of your own. Style has them.",
-    "CHUD has themes: 18 ready-made ones in Style. Rest the mouse on one, and the whole app tries it on.",
-    "Make your own: pick the colors of buttons, light, panels and text, or take them from the screen. It keeps every change by itself.",
-    "A theme brings its moving background to every page, and the eye at the top looks out in your color.",
-    "Borders can glow like neon, and light can be stronger or gone.",
-    "Copy a theme as a code, and a friend can paste it. Ctrl+Z takes back what you changed."
+    "The music bar has a loop button, and is short until you put the mouse on it.",
+    "The music bar at the top has a loop button: the song plays over and over until you press it again.",
+    "The music bar is short and out of the way. Put the mouse on it, and it opens with all its buttons."
   ]
 }
