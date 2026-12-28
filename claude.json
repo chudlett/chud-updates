@@ -5,9 +5,9 @@
     "FPS counter",
     "Overlay goes out"
   ],
-  "step": 2,
-  "minutes": 20.0,
-  "working": true,
-  "version": "0.11.1",
-  "at": 1798491850
+  "step": 3,
+  "minutes": 10,
+  "working": false,
+  "version": "0.11.2",
+  "at": 1798492149
 }
