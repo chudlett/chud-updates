@@ -2,13 +2,13 @@
   "title": "0.11.5: a new look for her",
   "steps": [
     "Out: full screen overlay",
-    "Draw her again",
-    "Put her into CHUD",
-    "Go through all of CHUD"
+    "Out: her new look",
+    "Three agents go through CHUD",
+    "Sort it into one list"
   ],
-  "step": 1,
-  "minutes": 20.0,
+  "step": 2,
+  "minutes": 15.0,
   "working": true,
-  "version": "0.11.4",
-  "at": 1798498191
+  "version": "0.11.5",
+  "at": 1798498607
 }
