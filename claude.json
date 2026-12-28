@@ -1,17 +1,16 @@
 {
   "title": "CHUD 0.9.0",
   "steps": [
-    "Use it as a main app, list what is missing",
-    "Build taskbar, visualizer, Home, covers, web, news, pages",
-    "Loop button and short music bar go out as 0.8.1",
+    "Taskbar, visualizer, Home, covers, web, news, pages",
+    "Loop button and short music bar",
     "Put it all together",
-    "Apple Music and lyrics",
     "Build it for Windows and check it",
-    "Send it out as an update"
+    "Send it out as an update",
+    "Apple Music"
   ],
-  "step": 2,
-  "minutes": 15.0,
+  "step": 3,
+  "minutes": 10.0,
   "working": true,
-  "version": "0.8.0",
-  "at": 1798478536
+  "version": "0.8.1",
+  "at": 1798479967
 }
