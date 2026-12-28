@@ -1,12 +1,12 @@
 {
-  "version": "0.11.3",
-  "file": "0.11.3/CHUD.exe",
-  "size": 12961792,
-  "sha256": "eba594c5cc54da986486eb51ace188d0d7d2b6a32e4f44101d5373c7634d0e83",
+  "version": "0.11.4",
+  "file": "0.11.4/CHUD.exe",
+  "size": 12996608,
+  "sha256": "db1056f8642bb7077434e6489d2b02cbd7b4a332845a629a5a73ebf6b95a6da4",
   "notes": [
-    "New mods for Garden Warfare 2 go in without an error, and the overlay sits at the top right.",
-    "\"Apply new mods\" no longer stops at an error in Frosty. Windows asks you once: choose Yes, and Frosty can change its old files again.",
-    "CryptBase.dll always goes from the game's folder, whoever put it there.",
-    "The overlay starts at the top right, and she is smaller, has red hair and stays on that box."
+    "The overlay and the crosshair show over games in full screen.",
+    "The overlay shows over games in full screen. Press \"Show it there, too\" on the Overlay page once, and choose Yes when Windows asks.",
+    "The crosshair does as well, with the same button.",
+    "If a game still hides it, the Overlay page says why and what to do."
   ]
 }
