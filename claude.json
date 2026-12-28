@@ -8,9 +8,9 @@
     "Check that exact app",
     "Send it out as an update"
   ],
-  "step": 5,
-  "minutes": 6.0,
-  "working": true,
+  "step": 6,
+  "minutes": 10,
+  "working": false,
   "version": "0.8.0",
-  "at": 1798446778
+  "at": 1798447206
 }
