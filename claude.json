@@ -1,15 +1,16 @@
 {
-  "title": "CHUD 0.6.7",
+  "title": "CHUD 0.7.0",
   "steps": [
-    "Write the Claude bar",
-    "Try it on a stand-in PC",
+    "Put a real web page into CHUD's window",
+    "Google, YouTube and more as apps",
+    "Polish every page",
     "Build it for Windows",
     "Check that exact app",
     "Send it out as an update"
   ],
-  "step": 5,
-  "minutes": 10,
-  "working": false,
+  "step": 0,
+  "minutes": 90.0,
+  "working": true,
   "version": "0.6.7",
-  "at": 1798433200
+  "at": 1798433600
 }
