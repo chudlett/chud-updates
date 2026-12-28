@@ -2,17 +2,16 @@
   "title": "CHUD 0.9.0",
   "steps": [
     "Use it as a main app, list what is missing",
-    "Split the work between agents",
-    "Seven agents at work: taskbar, visualizer, Home, covers, web, news, pages",
-    "Loop button and short music bar",
-    "Apple Music and lyrics",
+    "Build taskbar, visualizer, Home, covers, web, news, pages",
+    "Loop button and short music bar go out as 0.8.1",
     "Put it all together",
+    "Apple Music and lyrics",
     "Build it for Windows and check it",
     "Send it out as an update"
   ],
   "step": 2,
-  "minutes": 20.0,
+  "minutes": 15.0,
   "working": true,
   "version": "0.8.0",
-  "at": 1798478272
+  "at": 1798478536
 }
