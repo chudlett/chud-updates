@@ -1,11 +1,19 @@
 {
-  "version": "0.9.1",
-  "file": "0.9.1/CHUD.exe",
-  "size": 10835456,
-  "sha256": "37512d96626d1831e8c95f86133a4ca09391fc998ae0b7a13787b4f622277c36",
+  "version": "0.10.0",
+  "file": "0.10.0/CHUD.exe",
+  "size": 12409856,
+  "sha256": "ada116e7f7deb1c19090f50c41e54ecf4d7b94b725ed779eb689e3f418e5e9de",
   "notes": [
-    "Apple Music, Spotify and browsers show up in the music bar.",
-    "Play something in Apple Music, Spotify or a browser, and it shows in the music bar at the top: name, picture, pause, skip and loop.",
-    "Your hotkeys for play, next, previous and loop work for those, too."
+    "Eight new apps for your pen, and a new Tablet page, all with OpenTabletDriver.",
+    "CHUD reads your pen straight from OpenTabletDriver: pressure, both pen buttons and the keys on the tablet.",
+    "Sketch: paint with six brushes, layers and mirror drawing. Put a sketch on your desktop.",
+    "Notebook: handwritten pages. Hold the pen still at the end of a line for a clean shape.",
+    "Desk ink: Ctrl+Alt+D, and you draw on top of anything on your screen.",
+    "Glow: draw with neon light that moves to your music.",
+    "Beat: play along with the pen to whatever song is on.",
+    "Flipbook: draw a small animation and copy it as a GIF.",
+    "ASCII paint: your lines turn into characters, ready for Discord.",
+    "Pen moves: hold a pen button for a ring of shortcuts, or draw a shape. The tablet's keys do things, too.",
+    "The Tablet page shows your pen live and changes OpenTabletDriver's area with one press."
   ]
 }
