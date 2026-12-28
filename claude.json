@@ -1,13 +1,14 @@
 {
-  "title": "0.11.6: her old drawing is back",
+  "title": "Overlay in full screen",
   "steps": [
-    "Take the new drawing out",
-    "GitHub builds it",
-    "The list of things to add or fix"
+    "Small overlay",
+    "One yes for full screen and FPS",
+    "Trying it out",
+    "0.11.7 goes out"
   ],
   "step": 2,
-  "minutes": 25.0,
+  "minutes": 8.0,
   "working": true,
   "version": "0.11.6",
-  "at": 1798499646
+  "at": 1798501128
 }
