@@ -1,15 +1,15 @@
 {
   "title": "0.11.4: the overlay over full screen games",
   "steps": [
-    "0.11.3 is out: mods, CryptBase.dll, overlay at the top right",
-    "Found how to show above full screen",
-    "Building the small helper for it",
-    "Testing it on a real Windows",
-    "New drawing of her"
+    "Find a way",
+    "Build the helper",
+    "Wire it into CHUD",
+    "Test on a real Windows",
+    "Send it out"
   ],
-  "step": 2,
-  "minutes": 20.0,
+  "step": 1,
+  "minutes": 25.0,
   "working": true,
   "version": "0.11.3",
-  "at": 1798496885
+  "at": 1798497675
 }
