@@ -7,9 +7,9 @@
     "An overlay over games",
     "Build it for Windows and send it out"
   ],
-  "step": 2,
+  "step": 3,
   "minutes": 40.0,
   "working": true,
   "version": "0.10.0",
-  "at": 1798489419
+  "at": 1798489421
 }
