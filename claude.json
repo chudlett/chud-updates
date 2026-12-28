@@ -1,14 +1,13 @@
 {
-  "title": "0.11.5: a new look for her",
+  "title": "0.11.6: her old drawing is back",
   "steps": [
-    "Out: full screen overlay",
-    "Out: her new look",
-    "Three agents go through CHUD",
-    "Sort it into one list"
+    "Take the new drawing out",
+    "GitHub builds it",
+    "The list of things to add or fix"
   ],
-  "step": 2,
-  "minutes": 15.0,
+  "step": 1,
+  "minutes": 10.0,
   "working": true,
   "version": "0.11.5",
-  "at": 1798498607
+  "at": 1798499437
 }
