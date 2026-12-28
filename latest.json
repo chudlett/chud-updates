@@ -1,12 +1,12 @@
 {
-  "version": "0.6.4",
-  "file": "0.6.4/CHUD.exe",
-  "size": 8832512,
-  "sha256": "992cf0ceefa18dda0172864df7106667d1580c27d2b3e9c22187c2a146449999",
+  "version": "0.6.5",
+  "file": "0.6.5/CHUD.exe",
+  "size": 8845312,
+  "sha256": "636a652fc02e6a607c98cb12ec2d7da6532c315d37ceee6a82d4c9f8663122a2",
   "notes": [
-    "Garden Warfare 2 starts with your mods much sooner: Frosty only runs when you apply new ones.",
-    "\"Play with mods\" skips Frosty now. It only does FrostyFix's part, then the game starts.",
-    "\"Apply new mods\" is the button for mods you added or switched: Frosty puts them together first.",
-    "The page knows which mods are applied. It used to say \"Goes in next time\" for all of them."
+    "A music bar at the top of the window, with a line that waves with the song.",
+    "The song that plays has a bar at the top of the window, with its cover, pause and skip, and the volume.",
+    "Its line waves with the music. Pull it to another place in the song.",
+    "CHUD looks for a new version every half hour instead of every two."
   ]
 }
