@@ -8,9 +8,9 @@
     "Send it out as an update",
     "Apple Music"
   ],
-  "step": 3,
-  "minutes": 10.0,
+  "step": 4,
+  "minutes": 25.0,
   "working": true,
-  "version": "0.8.1",
-  "at": 1798479967
+  "version": "0.9.0",
+  "at": 1798480286
 }
