@@ -1,16 +1,19 @@
 {
-  "title": "CHUD 0.8.0",
+  "title": "CHUD 0.9.0",
   "steps": [
-    "Ready-made themes",
-    "A theme maker with your own colors",
-    "Look at it on every page",
-    "Build it for Windows",
-    "Check that exact app",
+    "Use it as a main app, list what is missing",
+    "Split the work between agents",
+    "Left taskbar on every page",
+    "Visualizer that comes along",
+    "Apple Music and lyrics",
+    "Home with live cards, real covers",
+    "Put it all together",
+    "Build it for Windows and check it",
     "Send it out as an update"
   ],
-  "step": 6,
-  "minutes": 10,
-  "working": false,
+  "step": 1,
+  "minutes": 8.0,
+  "working": true,
   "version": "0.8.0",
-  "at": 1798447206
+  "at": 1798471489
 }
