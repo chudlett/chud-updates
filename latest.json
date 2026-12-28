@@ -1,12 +1,11 @@
 {
-  "version": "0.11.0",
-  "file": "0.11.0/CHUD.exe",
-  "size": 12490240,
-  "sha256": "a57794cf5dc091ae1da72fa76426aac9a37fc9fffe048daede93cbfd551ab98b",
+  "version": "0.11.1",
+  "file": "0.11.1/CHUD.exe",
+  "size": 12491776,
+  "sha256": "127152416d6a259db6334d49f719b59d917dd5ab779c4a06bd8f048fd4352fba",
   "notes": [
-    "Steam, Discord and Claude in the taskbar, and a start menu of CHUD's own on the Windows key.",
-    "Steam, Discord and Claude have buttons at the top of the left taskbar. A click opens them, another one puts them away.",
-    "In full screen, programs open right beside CHUD's taskbar, so CHUD never goes away.",
-    "In full screen the Windows key opens CHUD's own start menu: switch between open windows, start anything, or just type."
+    "The Mods page doesn't freeze any more, and Steam, Discord and Claude stay away when you put them away.",
+    "The Mods page no longer freezes CHUD when you have many mods.",
+    "A second click on Steam, Discord or Claude in the taskbar puts them away, and they stay away."
   ]
 }
