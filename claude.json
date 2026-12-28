@@ -1,15 +1,16 @@
 {
-  "title": "Fixing Apply new mods",
+  "title": "0.11.3: mods without Frosty's error",
   "steps": [
-    "Frosty isn't allowed to delete one file",
-    "Finding out why only CHUD's start hits that",
-    "The overlay over full screen games",
-    "New look for her: red hair, top right",
-    "Send out 0.11.3"
+    "Mods: Frosty may change its old files again",
+    "CryptBase.dll always goes",
+    "Overlay top right, red hair, smaller",
+    "Building it on GitHub",
+    "Overlay over full screen games",
+    "New drawing of her"
   ],
-  "step": 1,
-  "minutes": 12.0,
+  "step": 3,
+  "minutes": 6.0,
   "working": true,
   "version": "0.11.2",
-  "at": 1798495548
+  "at": 1798496568
 }
