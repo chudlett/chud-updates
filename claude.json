@@ -1,13 +1,15 @@
 {
-  "title": "Start menu and overlay",
+  "title": "Fixing Apply new mods",
   "steps": [
-    "Two fixes",
-    "FPS counter",
-    "Overlay goes out"
+    "Frosty isn't allowed to delete one file",
+    "Finding out why only CHUD's start hits that",
+    "The overlay over full screen games",
+    "New look for her: red hair, top right",
+    "Send out 0.11.3"
   ],
-  "step": 3,
-  "minutes": 10,
-  "working": false,
+  "step": 1,
+  "minutes": 12.0,
+  "working": true,
   "version": "0.11.2",
-  "at": 1798492149
+  "at": 1798495548
 }
