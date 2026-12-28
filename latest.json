@@ -1,15 +1,12 @@
 {
-  "version": "0.6.3",
-  "file": "0.6.3/CHUD.exe",
-  "size": 8829440,
-  "sha256": "9934d26f2c66aaa83e50e92ff36f1e49aa97995b1fb011f8728e84d71ad1285a",
+  "version": "0.6.4",
+  "file": "0.6.4/CHUD.exe",
+  "size": 8832512,
+  "sha256": "992cf0ceefa18dda0172864df7106667d1580c27d2b3e9c22187c2a146449999",
   "notes": [
-    "Windows itself takes your wallpaper's color now, and your Garden Warfare 2 mods have a page of their own.",
-    "Windows takes your wallpaper's color, too: the taskbar, Start and everything else with an accent. Style has the switches.",
-    "Mods have a page of their own: every one with a switch, and what is in the game right now.",
-    "Garden Warfare 2 mods from Nexus, with pictures and search. What you download there is added by itself.",
-    "You see every step while CHUD starts the game with your mods.",
-    "The song for the start plays as soon as its file is in your Downloads.",
-    "Pick your accent from anywhere on the screen."
+    "Garden Warfare 2 starts with your mods much sooner: Frosty only runs when you apply new ones.",
+    "\"Play with mods\" skips Frosty now. It only does FrostyFix's part, then the game starts.",
+    "\"Apply new mods\" is the button for mods you added or switched: Frosty puts them together first.",
+    "The page knows which mods are applied. It used to say \"Goes in next time\" for all of them."
   ]
 }
