@@ -1,13 +1,14 @@
 {
-  "version": "0.12.0",
-  "file": "0.12.0/CHUD.exe",
-  "size": 13429248,
-  "sha256": "8cbce318d331ab56b411723169e244cb6e9d904c0d444a4abba14619fb7297e7",
+  "version": "0.12.1",
+  "file": "0.12.1/CHUD.exe",
+  "size": 13457920,
+  "sha256": "ff781d3ec2df50ba04931eaf9b8f195351da0f7abf431524ec44a1c7454fac5e",
   "notes": [
-    "Record your game, or save the last 30 seconds of it.",
-    "Record your game: Alt+F8 starts and stops, from anywhere. A red dot in the corner shows that it runs.",
-    "Alt+F7 saves the last 30 seconds, for when something just happened. Turn on \"Replay\" on the Clips page, or press the keys once.",
-    "Alt+` has a box for it: record, save the last seconds, your mic, and your last clips.",
-    "The Clips page plays them, cuts them, and makes a copy that fits into Discord."
+    "Ten small fixes: no more cut-off words, overlapping buttons, or pink that turns purple.",
+    "Pink stays pink in light mode, and no other color is muddy there any more.",
+    "Home: news pictures keep their words, the weather has cities to pick from, and Claude's bar stands beside your cards.",
+    "Widgets: each one shows what it looks like, and the page is full on an upright screen, too.",
+    "Library: filters that don't fit are behind one button.",
+    "Every page starts at the same place now, and short texts say it in fewer words instead of \"...\"."
   ]
 }
