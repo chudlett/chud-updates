@@ -7,9 +7,9 @@
     "Watch, cut, share your clips",
     "0.12.0 goes out"
   ],
-  "step": 0,
-  "minutes": 90.0,
-  "working": true,
-  "version": "0.11.8",
-  "at": 1798509916
+  "step": 5,
+  "minutes": 10,
+  "working": false,
+  "version": "0.12.0",
+  "at": 1798514071
 }
