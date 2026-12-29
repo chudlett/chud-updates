@@ -1,11 +1,13 @@
 {
-  "version": "0.11.8",
-  "file": "0.11.8/CHUD.exe",
-  "size": 13050368,
-  "sha256": "738a72d113bbc3b0157adb98c546df3cca6a229e5606d858f05307d7f8204138",
+  "version": "0.12.0",
+  "file": "0.12.0/CHUD.exe",
+  "size": 13429248,
+  "sha256": "8cbce318d331ab56b411723169e244cb6e9d904c0d444a4abba14619fb7297e7",
   "notes": [
-    "Your own picture can be the girl of the overlay.",
-    "Your own picture can be the girl of the overlay. Press \"Pick a picture\" on the Overlay page, drop one there, or copy one and press Ctrl+V. It stays on this PC.",
-    "Covers and other pictures look smoother where they are shown small."
+    "Record your game, or save the last 30 seconds of it.",
+    "Record your game: Alt+F8 starts and stops, from anywhere. A red dot in the corner shows that it runs.",
+    "Alt+F7 saves the last 30 seconds, for when something just happened. Turn on \"Replay\" on the Clips page, or press the keys once.",
+    "Alt+` has a box for it: record, save the last seconds, your mic, and your last clips.",
+    "The Clips page plays them, cuts them, and makes a copy that fits into Discord."
   ]
 }
