@@ -1,14 +1,12 @@
 {
-  "version": "0.12.1",
-  "file": "0.12.1/CHUD.exe",
-  "size": 13457920,
-  "sha256": "ff781d3ec2df50ba04931eaf9b8f195351da0f7abf431524ec44a1c7454fac5e",
+  "version": "0.13.0",
+  "file": "0.13.0/CHUD.exe",
+  "size": 13517824,
+  "sha256": "076b7e01288ce7647ee5d8d2f201228ca90c0df24333ca9abb7d4502166a5b3c",
   "notes": [
-    "Ten small fixes: no more cut-off words, overlapping buttons, or pink that turns purple.",
-    "Pink stays pink in light mode, and no other color is muddy there any more.",
-    "Home: news pictures keep their words, the weather has cities to pick from, and Claude's bar stands beside your cards.",
-    "Widgets: each one shows what it looks like, and the page is full on an upright screen, too.",
-    "Library: filters that don't fit are behind one button.",
-    "Every page starts at the same place now, and short texts say it in fewer words instead of \"...\"."
+    "Every open program on the taskbar, a red dot when one wants you, and X leaves the overlay on.",
+    "Every program you open is on CHUD's taskbar now, not only the pinned ones. A right click lists its windows, closes them, or pins it.",
+    "A red dot on Discord, Steam, Claude or anything else that wants you, with a number if it tells how many. It goes when you look.",
+    "Closing CHUD with X keeps the overlay, the crosshair and your hotkeys going. To quit it, right-click the eye at the top left."
   ]
 }
