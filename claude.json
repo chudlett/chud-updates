@@ -1,15 +1,15 @@
 {
-  "title": "Recording in the overlay",
+  "title": "10 small fixes",
   "steps": [
-    "Record the game with sound",
-    "Save the last 30 seconds",
-    "Buttons in the overlay",
-    "Watch, cut, share your clips",
-    "0.12.0 goes out"
+    "Home, news and weather",
+    "Library, Desk ink, Widgets, Tablet",
+    "Pink in light mode",
+    "Try everything",
+    "Version 0.12.1"
   ],
-  "step": 5,
-  "minutes": 10,
-  "working": false,
+  "step": 0,
+  "minutes": 12.0,
+  "working": true,
   "version": "0.12.0",
-  "at": 1798514071
+  "at": 1798555497
 }
