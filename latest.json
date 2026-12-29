@@ -1,11 +1,11 @@
 {
-  "version": "0.11.7",
-  "file": "0.11.7/CHUD.exe",
-  "size": 13014528,
-  "sha256": "9d45a2d92aaa57dfe333ccfa2a590cc1958bf3803e5d2fb927729365d6ef9f74",
+  "version": "0.11.8",
+  "file": "0.11.8/CHUD.exe",
+  "size": 13050368,
+  "sha256": "738a72d113bbc3b0157adb98c546df3cca6a229e5606d858f05307d7f8204138",
   "notes": [
-    "A small overlay that shows in full screen, with FPS that count at once.",
-    "The overlay over your game is small now: the game, its FPS, and the song while one plays. PC stats, the clock and her remarks can come back on the Overlay page.",
-    "One yes from Windows, and it shows over games in full screen and counts FPS, without signing out. CHUD asks you by itself."
+    "Your own picture can be the girl of the overlay.",
+    "Your own picture can be the girl of the overlay. Press \"Pick a picture\" on the Overlay page, drop one there, or copy one and press Ctrl+V. It stays on this PC.",
+    "Covers and other pictures look smoother where they are shown small."
   ]
 }
