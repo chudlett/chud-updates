@@ -6,9 +6,9 @@
     "Closing with X",
     "Try it and send it out"
   ],
-  "step": 1,
-  "minutes": 40.0,
+  "step": 2,
+  "minutes": 10.0,
   "working": true,
   "version": "0.12.1",
-  "at": 1798576417
+  "at": 1798579023
 }
