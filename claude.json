@@ -1,15 +1,15 @@
 {
-  "title": "Apple Music, right in CHUD's Songs",
+  "title": "Apple Music and more wallpapers",
   "steps": [
-    "Find out how Apple Music's own player runs in CHUD",
-    "Build it as the main page of Songs",
-    "Its songs in the music bar and the overlay",
-    "osu! songs in a small tab of their own",
-    "Try it on real Windows and send it out"
+    "Apple Music as the main page of Songs",
+    "Try it on a real Windows",
+    "More wallpapers to pick from",
+    "Build it for Windows",
+    "Send it out"
   ],
-  "step": 1,
-  "minutes": 100.0,
+  "step": 3,
+  "minutes": 20.0,
   "working": true,
   "version": "0.13.0",
-  "at": 1798635101
+  "at": 1798640597
 }
