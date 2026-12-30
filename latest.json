@@ -1,12 +1,13 @@
 {
-  "version": "0.13.0",
-  "file": "0.13.0/CHUD.exe",
-  "size": 13517824,
-  "sha256": "076b7e01288ce7647ee5d8d2f201228ca90c0df24333ca9abb7d4502166a5b3c",
+  "version": "0.14.0",
+  "file": "0.14.0/CHUD.exe",
+  "size": 13595648,
+  "sha256": "54d6ea6a487388376013012dbab2ddbd4fc4de2f2172f2aaad89051efb5279c2",
   "notes": [
-    "Every open program on the taskbar, a red dot when one wants you, and X leaves the overlay on.",
-    "Every program you open is on CHUD's taskbar now, not only the pinned ones. A right click lists its windows, closes them, or pins it.",
-    "A red dot on Discord, Steam, Claude or anything else that wants you, with a number if it tells how many. It goes when you look.",
-    "Closing CHUD with X keeps the overlay, the crosshair and your hotkeys going. To quit it, right-click the eye at the top left."
+    "Songs is Apple Music now, and there are many more wallpapers to pick from.",
+    "Songs opens on Apple Music, in CHUD's colors. Sign in once at the bottom left of the page, and your library and playlists are there.",
+    "The song goes on when you leave the page. The bar at the top and the overlay have it, with next, pause and loop.",
+    "Your osu! songs have a small tab beside it, as a plain list.",
+    "Many more wallpapers: 20 topics from Anime to Cats, pictures in your color, and the tabs New and Shuffle."
   ]
 }
