@@ -1,14 +1,15 @@
 {
-  "title": "Taskbar: open programs and red dots",
+  "title": "Apple Music, right in CHUD's Songs",
   "steps": [
-    "Every open program",
-    "Red dots",
-    "Closing with X",
-    "Try it and send it out"
+    "Find out how Apple Music's own player runs in CHUD",
+    "Build it as the main page of Songs",
+    "Its songs in the music bar and the overlay",
+    "osu! songs in a small tab of their own",
+    "Try it on real Windows and send it out"
   ],
-  "step": 4,
-  "minutes": 10,
-  "working": false,
+  "step": 1,
+  "minutes": 100.0,
+  "working": true,
   "version": "0.13.0",
-  "at": 1798579239
+  "at": 1798635101
 }
