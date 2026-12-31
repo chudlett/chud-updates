@@ -1,13 +1,14 @@
 {
-  "version": "0.14.0",
-  "file": "0.14.0/CHUD.exe",
-  "size": 13595648,
-  "sha256": "54d6ea6a487388376013012dbab2ddbd4fc4de2f2172f2aaad89051efb5279c2",
+  "version": "0.15.0",
+  "file": "0.15.0/CHUD.exe",
+  "size": 13773312,
+  "sha256": "4b13422ed131a35aebf700851f9a7d4c1333dad67c43826cb07f9b955a19e2bc",
   "notes": [
-    "Songs is Apple Music now, and there are many more wallpapers to pick from.",
-    "Songs opens on Apple Music, in CHUD's colors. Sign in once at the bottom left of the page, and your library and playlists are there.",
-    "The song goes on when you leave the page. The bar at the top and the overlay have it, with next, pause and loop.",
-    "Your osu! songs have a small tab beside it, as a plain list.",
-    "Many more wallpapers: 20 topics from Anime to Cats, pictures in your color, and the tabs New and Shuffle."
+    "Glossy new icons for CHUD's apps, your own names and logos, and run as admin.",
+    "New icons for CHUD's own apps: black gloss with your colors shining on it. The taskbar's settings have neon and other styles.",
+    "Give any game, program or website your own name and logo: right-click it. It only changes in CHUD.",
+    "Run as admin: right-click a program for once, or for always.",
+    "The mouse wheel moves the row of games on Home.",
+    "Small icons in a frame, like osu! and VALORANT, are large now. Garden Warfare 2 has its real cover, and Roblox a new one."
   ]
 }
