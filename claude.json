@@ -1,15 +1,13 @@
 {
-  "title": "Apple Music and more wallpapers",
+  "title": "New icons, names and logos",
   "steps": [
-    "Apple Music as the main page of Songs",
-    "Try it on a real Windows",
-    "More wallpapers to pick from",
-    "Build it for Windows",
+    "Write it",
+    "Build and test it",
     "Send it out"
   ],
-  "step": 5,
-  "minutes": 10,
-  "working": false,
+  "step": 1,
+  "minutes": 20.0,
+  "working": true,
   "version": "0.14.0",
-  "at": 1798641378
+  "at": 1798733486
 }
