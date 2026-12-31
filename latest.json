@@ -1,14 +1,11 @@
 {
-  "version": "0.15.0",
-  "file": "0.15.0/CHUD.exe",
-  "size": 13773312,
-  "sha256": "4b13422ed131a35aebf700851f9a7d4c1333dad67c43826cb07f9b955a19e2bc",
+  "version": "0.15.1",
+  "file": "0.15.1/CHUD.exe",
+  "size": 13779968,
+  "sha256": "fdb6f3707592fd5e0e2925d3a37aa5e33582c747bd0560c29e4b7f2d0547ff85",
   "notes": [
-    "Glossy new icons for CHUD's apps, your own names and logos, and run as admin.",
-    "New icons for CHUD's own apps: black gloss with your colors shining on it. The taskbar's settings have neon and other styles.",
-    "Give any game, program or website your own name and logo: right-click it. It only changes in CHUD.",
-    "Run as admin: right-click a program for once, or for always.",
-    "The mouse wheel moves the row of games on Home.",
-    "Small icons in a frame, like osu! and VALORANT, are large now. Garden Warfare 2 has its real cover, and Roblox a new one."
+    "Any wallpaper as a cover, and your own logo in front of it.",
+    "Your own logo stands in front of your own cover: on Home, in the library, everywhere.",
+    "Change cover opens on wallpapers: pick a topic, look through the best and newest, or search for anything. The name of the game doesn't matter."
   ]
 }
