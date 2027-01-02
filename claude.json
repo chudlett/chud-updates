@@ -1,13 +1,15 @@
 {
-  "title": "CHUD 0.16.0",
+  "title": "CHUD 0.17.0: a new eye, and better visuals",
   "steps": [
-    "Pins for the library",
+    "Draw new eyes",
+    "Pick the best",
+    "Go over every page",
     "Build it",
     "Send it out"
   ],
-  "step": 1,
-  "minutes": 8.0,
+  "step": 0,
+  "minutes": 40.0,
   "working": true,
-  "version": "0.15.1",
-  "at": 1798901750
+  "version": "0.16.0",
+  "at": 1798902671
 }
