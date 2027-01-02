@@ -1,11 +1,11 @@
 {
-  "version": "0.15.1",
-  "file": "0.15.1/CHUD.exe",
-  "size": 13779968,
-  "sha256": "fdb6f3707592fd5e0e2925d3a37aa5e33582c747bd0560c29e4b7f2d0547ff85",
+  "version": "0.16.0",
+  "file": "0.16.0/CHUD.exe",
+  "size": 13816320,
+  "sha256": "462b8f6cfb3578b483be71825f6ac3bb33b1e334787a140aeb1b2543ce1209d4",
   "notes": [
-    "Any wallpaper as a cover, and your own logo in front of it.",
-    "Your own logo stands in front of your own cover: on Home, in the library, everywhere.",
-    "Change cover opens on wallpapers: pick a topic, look through the best and newest, or search for anything. The name of the game doesn't matter."
+    "Pin anything to the top of a tidier library.",
+    "Pin anything to the top of the library: drag it up there, press the pin on its cover, or right-click it. Drag the pinned ones into any order.",
+    "The library is in parts now: pinned, games, websites, CHUD's apps and programs, each under its own name. Click a name to fold its part away."
   ]
 }
