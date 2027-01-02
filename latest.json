@@ -1,11 +1,13 @@
 {
-  "version": "0.16.0",
-  "file": "0.16.0/CHUD.exe",
-  "size": 13816320,
-  "sha256": "462b8f6cfb3578b483be71825f6ac3bb33b1e334787a140aeb1b2543ce1209d4",
+  "version": "0.17.0",
+  "file": "0.17.0/CHUD.exe",
+  "size": 13968384,
+  "sha256": "62f52f44f5a2831f74b49abd2a4d64eda5565d14c89faa2f70fbe59a85b1b622",
   "notes": [
-    "Pin anything to the top of a tidier library.",
-    "Pin anything to the top of the library: drag it up there, press the pin on its cover, or right-click it. Drag the pinned ones into any order.",
-    "The library is in parts now: pinned, games, websites, CHUD's apps and programs, each under its own name. Click a name to fold its part away."
+    "Five new eyes open CHUD, and everything behind it has better light.",
+    "CHUD opens with a new eye, and there are five to choose from: dragon, human, machine, eclipse and crimson. Or let it take turns.",
+    "The eye moves like a real one: it jumps to your mouse, holds, and never quite rests. Your own screen is mirrored in it.",
+    "Programs without a cover get one in black gloss now, lit in the colors of their own icon.",
+    "All moving backgrounds are drawn anew: a red wave of fine threads, a real nebula, clouds under the moon, an aurora over snow."
   ]
 }
