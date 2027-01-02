@@ -1,14 +1,14 @@
 {
-  "title": "CHUD 0.17.0",
+  "title": "CHUD 0.18.0",
   "steps": [
-    "Draw five new eyes",
-    "New covers and backgrounds",
-    "Build and try it",
+    "Redraw Home, Library, taskbar and covers",
+    "Put it together and try it",
+    "Build it",
     "Send it out"
   ],
-  "step": 4,
-  "minutes": 10,
-  "working": false,
+  "step": 0,
+  "minutes": 40.0,
+  "working": true,
   "version": "0.17.0",
-  "at": 1798908076
+  "at": 1798908140
 }
