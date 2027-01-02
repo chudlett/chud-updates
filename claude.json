@@ -1,13 +1,13 @@
 {
-  "title": "New icons, names and logos",
+  "title": "CHUD 0.16.0",
   "steps": [
-    "Write it",
-    "Build and test it",
+    "Pins for the library",
+    "Build it",
     "Send it out"
   ],
-  "step": 3,
-  "minutes": 10,
-  "working": false,
-  "version": "0.15.0",
-  "at": 1798735276
+  "step": 1,
+  "minutes": 8.0,
+  "working": true,
+  "version": "0.15.1",
+  "at": 1798901750
 }
